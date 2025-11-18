@@ -25,7 +25,7 @@ export default {
     {
       path: "/supplier/ppap",
       name: "PPAP",
-      component: () => import("@/views/supplier/PPAP.vue"),
+      component: () => import("@/views/supplier/ppap.vue"),
       meta: {
         title: "PPAP",
         roles: ["admin"]
