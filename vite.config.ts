@@ -18,7 +18,7 @@ export default ({ mode }: ConfigEnv): UserConfigExport => {
     resolve: {
       alias
     },
-    // 服务端渲染
+    // 服务端渲染1
     server: {
       // 端口号
       port: VITE_PORT,
