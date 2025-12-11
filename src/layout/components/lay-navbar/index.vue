@@ -50,9 +50,15 @@ const { t, locale, translationCh, translationEn } = useTranslationLang();
 
     <div v-if="layout === 'vertical'" class="vertical-header-right">
       <!-- 菜单搜索 -->
+<<<<<<< HEAD
       <LaySearch id="header-search" />
       <!-- 国际化 -->
       <el-dropdown id="header-translation" trigger="click">
+=======
+      <!-- <LaySearch id="header-search" /> -->
+      <!-- 国际化 -->
+      <!-- <el-dropdown id="header-translation" trigger="click">
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
         <GlobalizationIcon
           class="navbar-bg-hover w-[40px] h-[48px] p-[11px] cursor-pointer outline-hidden"
         />
@@ -82,11 +88,19 @@ const { t, locale, translationCh, translationEn } = useTranslationLang();
             </el-dropdown-item>
           </el-dropdown-menu>
         </template>
+<<<<<<< HEAD
       </el-dropdown>
       <!-- 全屏 -->
       <LaySidebarFullScreen id="full-screen" />
       <!-- 消息通知 -->
       <LayNotice id="header-notice" />
+=======
+      </el-dropdown> -->
+      <!-- 全屏 -->
+      <!-- <LaySidebarFullScreen id="full-screen" /> -->
+      <!-- 消息通知 -->
+      <!-- <LayNotice id="header-notice" /> -->
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
       <!-- 退出登录 -->
       <el-dropdown trigger="click">
         <span class="el-dropdown-link navbar-bg-hover select-none">
@@ -95,13 +109,21 @@ const { t, locale, translationCh, translationEn } = useTranslationLang();
         </span>
         <template #dropdown>
           <el-dropdown-menu class="logout">
+<<<<<<< HEAD
             <el-dropdown-item @click="toAccountSettings">
+=======
+            <!-- <el-dropdown-item @click="toAccountSettings">
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
               <IconifyIconOffline
                 :icon="AccountSettingsIcon"
                 style="margin: 5px"
               />
               {{ t("buttons.pureAccountSettings") }}
+<<<<<<< HEAD
             </el-dropdown-item>
+=======
+            </el-dropdown-item> -->
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
             <el-dropdown-item @click="logout">
               <IconifyIconOffline
                 :icon="LogoutCircleRLine"
@@ -112,13 +134,21 @@ const { t, locale, translationCh, translationEn } = useTranslationLang();
           </el-dropdown-menu>
         </template>
       </el-dropdown>
+<<<<<<< HEAD
       <span
+=======
+      <!-- <span
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
         class="set-icon navbar-bg-hover"
         :title="t('buttons.pureOpenSystemSet')"
         @click="onPanel"
       >
         <IconifyIconOffline :icon="Setting" />
+<<<<<<< HEAD
       </span>
+=======
+      </span> -->
+>>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
     </div>
   </div>
 </template>
