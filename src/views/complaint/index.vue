@@ -278,11 +278,8 @@ const teamOptions = [
 const dialogVisible = ref(false);
 const assignDialogVisible = ref(false);
 
-<<<<<<< HEAD
 const active = ref(0);
 
-=======
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
 const handleClose = (done: () => void) => {
   // ElMessageBox.confirm("Are you sure to close this dialog?")
   //   .then(() => {
@@ -292,13 +289,10 @@ const handleClose = (done: () => void) => {
   //     // catch error
   //   });
 };
-<<<<<<< HEAD
 const openDetailDialog = () => {
   active.value = 2;
   dialogVisible.value = true;
 };
-=======
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
 </script>
 
 <template>
@@ -448,11 +442,7 @@ const openDetailDialog = () => {
                   link
                   type="primary"
                   size="small"
-<<<<<<< HEAD
                   @click="openDetailDialog"
-=======
-                  @click="dialogVisible = true"
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
                 >
                   Detail
                 </el-button>
@@ -471,11 +461,7 @@ const openDetailDialog = () => {
     </el-row>
     <el-dialog v-model="dialogVisible" title="Ticket Details" width="70%">
       <div class="m-auto" style="width: 90%">
-<<<<<<< HEAD
         <el-steps style="max-width: 100%" :active="active">
-=======
-        <el-steps style="max-width: 100%" :active="2">
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
           <el-step title="Opened" description="Some description" />
           <el-step title="Under Investigation" description="Some description" />
           <el-step title="Closed" description="Some description" />
@@ -802,11 +788,13 @@ const openDetailDialog = () => {
 .el-card {
   margin-bottom: 20px;
 }
+
 .template-title {
-  border-left: 4px solid #409eff;
   padding-left: 10px;
   margin-bottom: 10px;
+  border-left: 4px solid #409eff;
 }
+
 :deep(.el-collapse-item__content) {
   padding: 40px;
 }

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-<<<<<<< HEAD
 import { ref } from "vue";
 import { ElMessageBox } from "element-plus";
 import { MoreFilled } from "@element-plus/icons-vue";
@@ -747,14 +746,3 @@ const openDetailDialog = () => {
   padding: 40px;
 }
 </style>
-=======
-defineOptions({
-  // name 作为一种规范最好必须写上并且和路由的name保持一致
-  name: "Effort"
-});
-</script>
-
-<template>
-  <h1>Complaint Effort Module</h1>
-</template>
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4

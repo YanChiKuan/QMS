@@ -27,13 +27,8 @@ export default {
       name: "Effort",
       component: () => import("@/views/complaint/effort.vue"),
       meta: {
-<<<<<<< HEAD
         title: "Complaint External",
         roles: ["admin"]
-=======
-        title: "Complaint Effort",
-        roles: ["common"]
->>>>>>> 9782389c781cb6e9820e65635dc5b301d504c5b4
       }
     }
   ]
